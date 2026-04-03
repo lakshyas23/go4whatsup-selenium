@@ -1,0 +1,9 @@
+target/
+reports/
+screenshots/
+logs/
+*.class
+*.log
+.idea/
+*.iml
+.DS_Store

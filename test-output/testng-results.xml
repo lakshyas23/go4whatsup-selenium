@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="11" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-03T10:52:29 IST" name="Go4Whatsup Test Suite" finished-at="2026-04-03T10:58:00 IST" duration-ms="330788">
+    <groups>
+      <group name="regression">
+        <method signature="LoginTest.tc04_fullOTPLoginFlow()[pri:4, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" name="tc04_fullOTPLoginFlow" class="com.go4whatsup.tests.LoginTest"/>
+        <method signature="DashboardTest.tc07_userNameViaCss()[pri:7, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" name="tc07_userNameViaCss" class="com.go4whatsup.tests.DashboardTest"/>
+        <method signature="DashboardTest.tc09_userPhoneViaCss()[pri:9, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" name="tc09_userPhoneViaCss" class="com.go4whatsup.tests.DashboardTest"/>
+        <method signature="DashboardTest.tc11_fullProfileAssertion()[pri:11, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" name="tc11_fullProfileAssertion" class="com.go4whatsup.tests.DashboardTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="LoginTest.tc04_fullOTPLoginFlow()[pri:4, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" name="tc04_fullOTPLoginFlow" class="com.go4whatsup.tests.LoginTest"/>
+        <method signature="DashboardTest.tc07_userNameViaCss()[pri:7, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" name="tc07_userNameViaCss" class="com.go4whatsup.tests.DashboardTest"/>
+        <method signature="DashboardTest.tc09_userPhoneViaCss()[pri:9, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" name="tc09_userPhoneViaCss" class="com.go4whatsup.tests.DashboardTest"/>
+        <method signature="DashboardTest.tc11_fullProfileAssertion()[pri:11, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" name="tc11_fullProfileAssertion" class="com.go4whatsup.tests.DashboardTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-04-03T10:52:29 IST" name="Login Tests" finished-at="2026-04-03T10:52:57 IST" duration-ms="28238">
+      <class name="com.go4whatsup.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" started-at="2026-04-03T10:52:29 IST" name="setUp" finished-at="2026-04-03T10:52:34 IST" duration-ms="4655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_loginPageLoads()[pri:1, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" started-at="2026-04-03T10:52:34 IST" name="tc01_loginPageLoads" description="TC01 — Login page loads correctly" finished-at="2026-04-03T10:52:34 IST" duration-ms="243" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_loginPageLoads -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" started-at="2026-04-03T10:52:34 IST" name="captureOnFailure" finished-at="2026-04-03T10:52:34 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc01_loginPageLoads status=SUCCESS method=LoginTest.tc01_loginPageLoads()[pri:1, instance:com.go4whatsup.tests.LoginTest@4f8969b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method signature="tc02_mobileNumberEntry()[pri:2, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" started-at="2026-04-03T10:52:34 IST" name="tc02_mobileNumberEntry" description="TC02 — Mobile number can be typed" finished-at="2026-04-03T10:52:35 IST" duration-ms="1122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_mobileNumberEntry -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" started-at="2026-04-03T10:52:35 IST" name="captureOnFailure" finished-at="2026-04-03T10:52:35 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc02_mobileNumberEntry status=SUCCESS method=LoginTest.tc02_mobileNumberEntry()[pri:2, instance:com.go4whatsup.tests.LoginTest@4f8969b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method signature="tc03_sendOtpButtonEnabled()[pri:3, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" started-at="2026-04-03T10:52:35 IST" name="tc03_sendOtpButtonEnabled" description="TC03 — Send OTP button is visible and enabled" finished-at="2026-04-03T10:52:37 IST" duration-ms="1271" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_sendOtpButtonEnabled -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" started-at="2026-04-03T10:52:37 IST" name="captureOnFailure" finished-at="2026-04-03T10:52:37 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc03_sendOtpButtonEnabled status=SUCCESS method=LoginTest.tc03_sendOtpButtonEnabled()[pri:3, instance:com.go4whatsup.tests.LoginTest@4f8969b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method signature="tc04_fullOTPLoginFlow()[pri:4, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" started-at="2026-04-03T10:52:37 IST" name="tc04_fullOTPLoginFlow" description="TC04 — Full OTP login flow" finished-at="2026-04-03T10:52:57 IST" duration-ms="20418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_fullOTPLoginFlow -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" started-at="2026-04-03T10:52:57 IST" name="captureOnFailure" finished-at="2026-04-03T10:52:57 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc04_fullOTPLoginFlow status=SUCCESS method=LoginTest.tc04_fullOTPLoginFlow()[pri:4, instance:com.go4whatsup.tests.LoginTest@4f8969b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.go4whatsup.tests.LoginTest@4f8969b0]" started-at="2026-04-03T10:52:57 IST" name="tearDown" finished-at="2026-04-03T10:52:57 IST" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.go4whatsup.tests.LoginTest -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-04-03T10:52:58 IST" name="Dashboard Tests" finished-at="2026-04-03T10:55:45 IST" duration-ms="167676">
+      <class name="com.go4whatsup.tests.DashboardTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:52:58 IST" name="setUp" finished-at="2026-04-03T10:53:21 IST" duration-ms="23552" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc05_dashboardUrl()[pri:5, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:53:21 IST" name="tc05_dashboardUrl" description="TC05 — Verify URL is /dashboard after login" finished-at="2026-04-03T10:53:22 IST" duration-ms="304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_dashboardUrl -->
+        <test-method signature="tc06_loginFormIsGone()[pri:6, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:53:22 IST" name="tc06_loginFormIsGone" description="TC06 — Verify login form is no longer visible on dashboard" finished-at="2026-04-03T10:53:42 IST" duration-ms="20292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_loginFormIsGone -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:53:22 IST" name="captureOnFailure" finished-at="2026-04-03T10:53:22 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc05_dashboardUrl status=SUCCESS method=DashboardTest.tc05_dashboardUrl()[pri:5, instance:com.go4whatsup.tests.DashboardTest@46c670a6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:53:42 IST" name="captureOnFailure" finished-at="2026-04-03T10:53:42 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc06_loginFormIsGone status=SUCCESS method=DashboardTest.tc06_loginFormIsGone()[pri:6, instance:com.go4whatsup.tests.DashboardTest@46c670a6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method signature="tc07_userNameViaCss()[pri:7, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:53:42 IST" name="tc07_userNameViaCss" description="TC07 — Verify user name via CSS" finished-at="2026-04-03T10:54:13 IST" duration-ms="30776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_userNameViaCss -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:54:13 IST" name="captureOnFailure" finished-at="2026-04-03T10:54:13 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc07_userNameViaCss status=SUCCESS method=DashboardTest.tc07_userNameViaCss()[pri:7, instance:com.go4whatsup.tests.DashboardTest@46c670a6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method signature="tc08_userNameViaXPath()[pri:8, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:54:13 IST" name="tc08_userNameViaXPath" description="TC08 — Verify user name via XPath" finished-at="2026-04-03T10:54:13 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_userNameViaXPath -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:54:13 IST" name="captureOnFailure" finished-at="2026-04-03T10:54:13 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc08_userNameViaXPath status=SUCCESS method=DashboardTest.tc08_userNameViaXPath()[pri:8, instance:com.go4whatsup.tests.DashboardTest@46c670a6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method signature="tc09_userPhoneViaCss()[pri:9, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:54:13 IST" name="tc09_userPhoneViaCss" description="TC09 — Verify phone number via CSS" finished-at="2026-04-03T10:54:44 IST" duration-ms="30822" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc09_userPhoneViaCss -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:54:44 IST" name="captureOnFailure" finished-at="2026-04-03T10:54:44 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc09_userPhoneViaCss status=SUCCESS method=DashboardTest.tc09_userPhoneViaCss()[pri:9, instance:com.go4whatsup.tests.DashboardTest@46c670a6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method signature="tc10_userPhoneViaXPath()[pri:10, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:54:44 IST" name="tc10_userPhoneViaXPath" description="TC10 — Verify phone number via XPath" finished-at="2026-04-03T10:54:44 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc10_userPhoneViaXPath -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:54:44 IST" name="captureOnFailure" finished-at="2026-04-03T10:54:44 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc10_userPhoneViaXPath status=SUCCESS method=DashboardTest.tc10_userPhoneViaXPath()[pri:10, instance:com.go4whatsup.tests.DashboardTest@46c670a6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method signature="tc11_fullProfileAssertion()[pri:11, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:54:44 IST" name="tc11_fullProfileAssertion" description="TC11 — Full profile assertion: name + phone + URL" finished-at="2026-04-03T10:55:45 IST" duration-ms="61413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc11_fullProfileAssertion -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:55:45 IST" name="captureOnFailure" finished-at="2026-04-03T10:55:45 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc11_fullProfileAssertion status=SUCCESS method=DashboardTest.tc11_fullProfileAssertion()[pri:11, instance:com.go4whatsup.tests.DashboardTest@46c670a6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.go4whatsup.tests.DashboardTest@46c670a6]" started-at="2026-04-03T10:55:45 IST" name="tearDown" finished-at="2026-04-03T10:55:45 IST" duration-ms="209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.go4whatsup.tests.DashboardTest -->
+    </test> <!-- Dashboard Tests -->
+    <test started-at="2026-04-03T10:55:45 IST" name="Template Tests" finished-at="2026-04-03T10:58:00 IST" duration-ms="134434">
+      <class name="com.go4whatsup.tests.TemplateTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:55:45 IST" name="setUp" finished-at="2026-04-03T10:55:47 IST" duration-ms="1639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPages()[pri:0, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:55:47 IST" name="initPages" finished-at="2026-04-03T10:55:47 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="tc01_createTemplateEndToEnd()[pri:1, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:55:47 IST" name="tc01_createTemplateEndToEnd" description="TC01 — Login → /new-dashboard → Use Sample Template → fill → submit → search → Test → Submit" finished-at="2026-04-03T10:56:39 IST" duration-ms="52110" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: [[ChromeDriver: chrome on windows (ed2ce285e5dc2d4090da9033dfc4b50c)] -> css selector: button[type='submit'].btn_theme] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.16.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.167, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64614}, goog:processID: 8740, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64614/devtoo..., se:cdpVersion: 146.0.7680.167, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed2ce285e5dc2d4090da9033dfc4b50c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: [[ChromeDriver: chrome on windows (ed2ce285e5dc2d4090da9033dfc4b50c)] -> css selector: button[type='submit'].btn_theme] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.16.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.167, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64614}, goog:processID: 8740, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64614/devtoo..., se:cdpVersion: 146.0.7680.167, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed2ce285e5dc2d4090da9033dfc4b50c
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.go4whatsup.utils.WaitUtils.waitForClickable(WaitUtils.java:70)
+at com.go4whatsup.pages.BasePage.waitForClickable(BasePage.java:48)
+at com.go4whatsup.pages.BasePage.click(BasePage.java:54)
+at com.go4whatsup.pages.CreateTemplatePage.clickSubmit(CreateTemplatePage.java:86)
+at com.go4whatsup.tests.TemplateTest.tc01_createTemplateEndToEnd(TemplateTest.java:84)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_createTemplateEndToEnd -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:56:39 IST" name="captureOnFailure" finished-at="2026-04-03T10:56:39 IST" duration-ms="101" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc01_createTemplateEndToEnd status=FAILURE method=TemplateTest.tc01_createTemplateEndToEnd()[pri:1, instance:com.go4whatsup.tests.TemplateTest@2a2da905] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method is-config="true" signature="initPages()[pri:0, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:56:39 IST" name="initPages" finished-at="2026-04-03T10:56:39 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="tc02_createTemplateAndPollStatus()[pri:2, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:56:39 IST" name="tc02_createTemplateAndPollStatus" description="TC02 — Create template then poll status every 30s until APPROVED/REJECTED" finished-at="2026-04-03T10:57:25 IST" duration-ms="45925" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.cssSelector: input#phone' (tried for 20 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.cssSelector: input#phone' (tried for 20 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.go4whatsup.utils.WaitUtils.waitForVisibleElement(WaitUtils.java:59)
+at com.go4whatsup.pages.LoginPage.open(LoginPage.java:60)
+at com.go4whatsup.tests.TemplateTest.performLogin(TemplateTest.java:36)
+at com.go4whatsup.tests.TemplateTest.tc02_createTemplateAndPollStatus(TemplateTest.java:129)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input#phone"}
+  (Session info: chrome=146.0.7680.167)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.16.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed2ce285e5dc2d4090da9033dfc4b50c, findElement {value=input#phone, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.167, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64614}, goog:processID: 8740, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64614/devtoo..., se:cdpVersion: 146.0.7680.167, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed2ce285e5dc2d4090da9033dfc4b50c
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at com.sun.proxy.$Proxy30.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+... 32 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_createTemplateAndPollStatus -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:57:25 IST" name="captureOnFailure" finished-at="2026-04-03T10:57:26 IST" duration-ms="92" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc02_createTemplateAndPollStatus status=FAILURE method=TemplateTest.tc02_createTemplateAndPollStatus()[pri:2, instance:com.go4whatsup.tests.TemplateTest@2a2da905] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method is-config="true" signature="initPages()[pri:0, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:57:26 IST" name="initPages" finished-at="2026-04-03T10:57:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="tc03_directManageTemplateTestFlow()[pri:3, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:57:26 IST" name="tc03_directManageTemplateTestFlow" description="TC03 — Direct /manage-template → search &#039;Sdfsd&#039; → Test → enter mobile → Submit" finished-at="2026-04-03T10:57:59 IST" duration-ms="33776" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.cssSelector: input#phone' (tried for 20 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.cssSelector: input#phone' (tried for 20 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.go4whatsup.utils.WaitUtils.waitForVisibleElement(WaitUtils.java:59)
+at com.go4whatsup.pages.LoginPage.open(LoginPage.java:60)
+at com.go4whatsup.tests.TemplateTest.performLogin(TemplateTest.java:36)
+at com.go4whatsup.tests.TemplateTest.tc03_directManageTemplateTestFlow(TemplateTest.java:171)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"input#phone"}
+  (Session info: chrome=146.0.7680.167)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.16.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed2ce285e5dc2d4090da9033dfc4b50c, findElement {value=input#phone, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.167, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64614}, goog:processID: 8740, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64614/devtoo..., se:cdpVersion: 146.0.7680.167, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed2ce285e5dc2d4090da9033dfc4b50c
+at jdk.internal.reflect.GeneratedConstructorAccessor28.newInstance(Unknown Source)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at com.sun.proxy.$Proxy30.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+... 32 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_directManageTemplateTestFlow -->
+        <test-method is-config="true" signature="captureOnFailure(org.testng.ITestResult)[pri:0, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:57:59 IST" name="captureOnFailure" finished-at="2026-04-03T10:58:00 IST" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc03_directManageTemplateTestFlow status=FAILURE method=TemplateTest.tc03_directManageTemplateTestFlow()[pri:3, instance:com.go4whatsup.tests.TemplateTest@2a2da905] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureOnFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.go4whatsup.tests.TemplateTest@2a2da905]" started-at="2026-04-03T10:58:00 IST" name="tearDown" finished-at="2026-04-03T10:58:00 IST" duration-ms="306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.go4whatsup.tests.TemplateTest -->
+    </test> <!-- Template Tests -->
+  </suite> <!-- Go4Whatsup Test Suite -->
+</testng-results>

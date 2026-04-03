@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" class="navigator-link">
+              <span class="suite-name border-failed">Go4Whatsup Test Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Go4Whatsup_Test_Suite" class="navigator-link ">
+                    <span>C:\Users\DELL\eclipse-workspace\go4whatsup-selenium\src\test\resources\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Go4Whatsup_Test_Suite" class="navigator-link ">
+                    <span class="test-stats">3 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Go4Whatsup_Test_Suite" class="navigator-link ">
+                    <span>2 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Go4Whatsup_Test_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Go4Whatsup_Test_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Go4Whatsup_Test_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Go4Whatsup_Test_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">14 methods, 3 failed,   11 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" class="hide-methods failed suite-Go4Whatsup_Test_Suite"> (hide)</a> <!-- hide-methods failed suite-Go4Whatsup_Test_Suite -->
+                      <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" class="show-methods failed suite-Go4Whatsup_Test_Suite"> (show)</a> <!-- show-methods failed suite-Go4Whatsup_Test_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Go4Whatsup_Test_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.TemplateTest" class="method navigator-link" hash-for-method="tc01_createTemplateEndToEnd">tc01_createTemplateEndToEnd</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.TemplateTest" class="method navigator-link" hash-for-method="tc02_createTemplateAndPollStatus">tc02_createTemplateAndPollStatus</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.TemplateTest" class="method navigator-link" hash-for-method="tc03_directManageTemplateTestFlow">tc03_directManageTemplateTestFlow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Go4Whatsup_Test_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" class="hide-methods passed suite-Go4Whatsup_Test_Suite"> (hide)</a> <!-- hide-methods passed suite-Go4Whatsup_Test_Suite -->
+                      <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" class="show-methods passed suite-Go4Whatsup_Test_Suite"> (show)</a> <!-- show-methods passed suite-Go4Whatsup_Test_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Go4Whatsup_Test_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.LoginTest" class="method navigator-link" hash-for-method="tc01_loginPageLoads">tc01_loginPageLoads</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.LoginTest" class="method navigator-link" hash-for-method="tc02_mobileNumberEntry">tc02_mobileNumberEntry</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.LoginTest" class="method navigator-link" hash-for-method="tc03_sendOtpButtonEnabled">tc03_sendOtpButtonEnabled</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.LoginTest" class="method navigator-link" hash-for-method="tc04_fullOTPLoginFlow">tc04_fullOTPLoginFlow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.DashboardTest" class="method navigator-link" hash-for-method="tc05_dashboardUrl">tc05_dashboardUrl</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.DashboardTest" class="method navigator-link" hash-for-method="tc06_loginFormIsGone">tc06_loginFormIsGone</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.DashboardTest" class="method navigator-link" hash-for-method="tc07_userNameViaCss">tc07_userNameViaCss</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.DashboardTest" class="method navigator-link" hash-for-method="tc08_userNameViaXPath">tc08_userNameViaXPath</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.DashboardTest" class="method navigator-link" hash-for-method="tc09_userPhoneViaCss">tc09_userPhoneViaCss</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.DashboardTest" class="method navigator-link" hash-for-method="tc10_userPhoneViaXPath">tc10_userPhoneViaXPath</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Go4Whatsup_Test_Suite" title="com.go4whatsup.tests.DashboardTest" class="method navigator-link" hash-for-method="tc11_fullProfileAssertion">tc11_fullProfileAssertion</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Go4Whatsup_Test_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Go4Whatsup_Test_Suite" class="panel Go4Whatsup_Test_Suite">
+          <div class="suite-Go4Whatsup_Test_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.go4whatsup.tests.TemplateTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc01_createTemplateEndToEnd">
+                  </a> <!-- tc01_createTemplateEndToEnd -->
+                  <span class="method-name">tc01_createTemplateEndToEnd</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: [[ChromeDriver: chrome on windows (ed2ce285e5dc2d4090da9033dfc4b50c)] -&gt; css selector: button[type=&apos;submit&apos;].btn_theme] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;11.0.16.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.167, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64614}, goog:processID: 8740, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64614/devtoo..., se:cdpVersion: 146.0.7680.167, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed2ce285e5dc2d4090da9033dfc4b50c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.go4whatsup.utils.WaitUtils.waitForClickable(WaitUtils.java:70)
+	at com.go4whatsup.pages.BasePage.waitForClickable(BasePage.java:48)
+	at com.go4whatsup.pages.BasePage.click(BasePage.java:54)
+	at com.go4whatsup.pages.CreateTemplatePage.clickSubmit(CreateTemplatePage.java:86)
+	at com.go4whatsup.tests.TemplateTest.tc01_createTemplateEndToEnd(TemplateTest.java:84)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                  <em>
+(TC01 — Login → /new-dashboard → Use Sample Template → fill → submit → search → Test → Submit)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc02_createTemplateAndPollStatus">
+                  </a> <!-- tc02_createTemplateAndPollStatus -->
+                  <span class="method-name">tc02_createTemplateAndPollStatus</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.cssSelector: input#phone&apos; (tried for 20 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.go4whatsup.utils.WaitUtils.waitForVisibleElement(WaitUtils.java:59)
+	at com.go4whatsup.pages.LoginPage.open(LoginPage.java:60)
+	at com.go4whatsup.tests.TemplateTest.performLogin(TemplateTest.java:36)
+	at com.go4whatsup.tests.TemplateTest.tc02_createTemplateAndPollStatus(TemplateTest.java:129)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input#phone&quot;}
+  (Session info: chrome=146.0.7680.167)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;11.0.16.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed2ce285e5dc2d4090da9033dfc4b50c, findElement {value=input#phone, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.167, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64614}, goog:processID: 8740, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64614/devtoo..., se:cdpVersion: 146.0.7680.167, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed2ce285e5dc2d4090da9033dfc4b50c
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy30.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	... 32 more
+
+</div> <!-- stack-trace -->
+                  <em>
+(TC02 — Create template then poll status every 30s until APPROVED/REJECTED)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc03_directManageTemplateTestFlow">
+                  </a> <!-- tc03_directManageTemplateTestFlow -->
+                  <span class="method-name">tc03_directManageTemplateTestFlow</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.cssSelector: input#phone&apos; (tried for 20 second(s) with 500 milliseconds interval)
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.go4whatsup.utils.WaitUtils.waitForVisibleElement(WaitUtils.java:59)
+	at com.go4whatsup.pages.LoginPage.open(LoginPage.java:60)
+	at com.go4whatsup.tests.TemplateTest.performLogin(TemplateTest.java:36)
+	at com.go4whatsup.tests.TemplateTest.tc03_directManageTemplateTestFlow(TemplateTest.java:171)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;input#phone&quot;}
+  (Session info: chrome=146.0.7680.167)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.18.1&apos;, revision: &apos;b1d3319b48&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;11.0.16.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ed2ce285e5dc2d4090da9033dfc4b50c, findElement {value=input#phone, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.167, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64614}, goog:processID: 8740, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64614/devtoo..., se:cdpVersion: 146.0.7680.167, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ed2ce285e5dc2d4090da9033dfc4b50c
+	at jdk.internal.reflect.GeneratedConstructorAccessor28.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:519)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy30.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	... 32 more
+
+</div> <!-- stack-trace -->
+                  <em>
+(TC03 — Direct /manage-template → search 'Sdfsd' → Test → enter mobile → Submit)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Go4Whatsup_Test_Suite-class-failed -->
+          <div class="suite-Go4Whatsup_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.go4whatsup.tests.DashboardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc05_dashboardUrl">
+                  </a> <!-- tc05_dashboardUrl -->
+                  <span class="method-name">tc05_dashboardUrl</span>
+                  <em>
+(TC05 — Verify URL is /dashboard after login)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc06_loginFormIsGone">
+                  </a> <!-- tc06_loginFormIsGone -->
+                  <span class="method-name">tc06_loginFormIsGone</span>
+                  <em>
+(TC06 — Verify login form is no longer visible on dashboard)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc07_userNameViaCss">
+                  </a> <!-- tc07_userNameViaCss -->
+                  <span class="method-name">tc07_userNameViaCss</span>
+                  <em>
+(TC07 — Verify user name via CSS)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc08_userNameViaXPath">
+                  </a> <!-- tc08_userNameViaXPath -->
+                  <span class="method-name">tc08_userNameViaXPath</span>
+                  <em>
+(TC08 — Verify user name via XPath)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc09_userPhoneViaCss">
+                  </a> <!-- tc09_userPhoneViaCss -->
+                  <span class="method-name">tc09_userPhoneViaCss</span>
+                  <em>
+(TC09 — Verify phone number via CSS)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc10_userPhoneViaXPath">
+                  </a> <!-- tc10_userPhoneViaXPath -->
+                  <span class="method-name">tc10_userPhoneViaXPath</span>
+                  <em>
+(TC10 — Verify phone number via XPath)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc11_fullProfileAssertion">
+                  </a> <!-- tc11_fullProfileAssertion -->
+                  <span class="method-name">tc11_fullProfileAssertion</span>
+                  <em>
+(TC11 — Full profile assertion: name + phone + URL)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Go4Whatsup_Test_Suite-class-passed -->
+          <div class="suite-Go4Whatsup_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.go4whatsup.tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc01_loginPageLoads">
+                  </a> <!-- tc01_loginPageLoads -->
+                  <span class="method-name">tc01_loginPageLoads</span>
+                  <em>
+(TC01 — Login page loads correctly)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc02_mobileNumberEntry">
+                  </a> <!-- tc02_mobileNumberEntry -->
+                  <span class="method-name">tc02_mobileNumberEntry</span>
+                  <em>
+(TC02 — Mobile number can be typed)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc03_sendOtpButtonEnabled">
+                  </a> <!-- tc03_sendOtpButtonEnabled -->
+                  <span class="method-name">tc03_sendOtpButtonEnabled</span>
+                  <em>
+(TC03 — Send OTP button is visible and enabled)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc04_fullOTPLoginFlow">
+                  </a> <!-- tc04_fullOTPLoginFlow -->
+                  <span class="method-name">tc04_fullOTPLoginFlow</span>
+                  <em>
+(TC04 — Full OTP login flow)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Go4Whatsup_Test_Suite-class-passed -->
+        </div> <!-- panel Go4Whatsup_Test_Suite -->
+        <div panel-name="test-xml-Go4Whatsup_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\DELL\eclipse-workspace\go4whatsup-selenium\src\test\resources\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;1&quot; name=&quot;Go4Whatsup Test Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;2&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.go4whatsup.listeners.ExtentReportListener&quot;/&gt;
+    &lt;listener class-name=&quot;com.go4whatsup.listeners.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;1&quot; name=&quot;Login Tests&quot; verbose=&quot;2&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.go4whatsup.tests.LoginTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Login Tests --&gt;
+  &lt;test thread-count=&quot;1&quot; name=&quot;Dashboard Tests&quot; verbose=&quot;2&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.go4whatsup.tests.DashboardTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Dashboard Tests --&gt;
+  &lt;test thread-count=&quot;1&quot; name=&quot;Template Tests&quot; verbose=&quot;2&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.go4whatsup.tests.TemplateTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Template Tests --&gt;
+&lt;/suite&gt; &lt;!-- Go4Whatsup Test Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Go4Whatsup_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Go4Whatsup Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Login Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Dashboard Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Template Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Go4Whatsup_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Go4Whatsup Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">regression</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc04_fullOTPLoginFlow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc07_userNameViaCss</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc09_userPhoneViaCss</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc11_fullProfileAssertion</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc04_fullOTPLoginFlow</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc07_userNameViaCss</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc09_userPhoneViaCss</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc11_fullProfileAssertion</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Go4Whatsup_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Go4Whatsup Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Go4Whatsup_Test_Suite');
+function tableData_Go4Whatsup_Test_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(14);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'tc11_fullProfileAssertion')
+data.setCell(0, 2, 'com.go4whatsup.tests.DashboardTest')
+data.setCell(0, 3, 61413);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'tc01_createTemplateEndToEnd')
+data.setCell(1, 2, 'com.go4whatsup.tests.TemplateTest')
+data.setCell(1, 3, 52110);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'tc02_createTemplateAndPollStatus')
+data.setCell(2, 2, 'com.go4whatsup.tests.TemplateTest')
+data.setCell(2, 3, 45925);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'tc03_directManageTemplateTestFlow')
+data.setCell(3, 2, 'com.go4whatsup.tests.TemplateTest')
+data.setCell(3, 3, 33776);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'tc09_userPhoneViaCss')
+data.setCell(4, 2, 'com.go4whatsup.tests.DashboardTest')
+data.setCell(4, 3, 30822);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'tc07_userNameViaCss')
+data.setCell(5, 2, 'com.go4whatsup.tests.DashboardTest')
+data.setCell(5, 3, 30776);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'tc04_fullOTPLoginFlow')
+data.setCell(6, 2, 'com.go4whatsup.tests.LoginTest')
+data.setCell(6, 3, 20418);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'tc06_loginFormIsGone')
+data.setCell(7, 2, 'com.go4whatsup.tests.DashboardTest')
+data.setCell(7, 3, 20292);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'tc03_sendOtpButtonEnabled')
+data.setCell(8, 2, 'com.go4whatsup.tests.LoginTest')
+data.setCell(8, 3, 1271);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'tc02_mobileNumberEntry')
+data.setCell(9, 2, 'com.go4whatsup.tests.LoginTest')
+data.setCell(9, 3, 1122);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'tc05_dashboardUrl')
+data.setCell(10, 2, 'com.go4whatsup.tests.DashboardTest')
+data.setCell(10, 3, 304);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'tc01_loginPageLoads')
+data.setCell(11, 2, 'com.go4whatsup.tests.LoginTest')
+data.setCell(11, 3, 243);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'tc10_userPhoneViaXPath')
+data.setCell(12, 2, 'com.go4whatsup.tests.DashboardTest')
+data.setCell(12, 3, 153);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'tc08_userNameViaXPath')
+data.setCell(13, 2, 'com.go4whatsup.tests.DashboardTest')
+data.setCell(13, 3, 121);
+window.suiteTableData['Go4Whatsup_Test_Suite']= { tableData: data, tableDiv: 'times-div-Go4Whatsup_Test_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 4 minutes</span>
+              <div id="times-div-Go4Whatsup_Test_Suite">
+              </div> <!-- times-div-Go4Whatsup_Test_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Go4Whatsup_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Go4Whatsup Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Go4Whatsup_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Go4Whatsup_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.go4whatsup.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">tc01_loginPageLoads</span>
+                <span class="method-start">4668 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc01_loginPageLoads status=SUCCESS method=LoginTest.tc01_loginPageLoads()[pri:1, in...)</span>
+                <span class="method-start">4920 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc02_mobileNumberEntry</span>
+                <span class="method-start">4924 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc02_mobileNumberEntry status=SUCCESS method=LoginTest.tc02_mobileNumberEntry()[pri...)</span>
+                <span class="method-start">6048 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc03_sendOtpButtonEnabled</span>
+                <span class="method-start">6049 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc03_sendOtpButtonEnabled status=SUCCESS method=LoginTest.tc03_sendOtpButtonEnabled...)</span>
+                <span class="method-start">7321 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc04_fullOTPLoginFlow</span>
+                <span class="method-start">7323 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc04_fullOTPLoginFlow status=SUCCESS method=LoginTest.tc04_fullOTPLoginFlow()[pri:4...)</span>
+                <span class="method-start">27744 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">27758 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.go4whatsup.tests.DashboardTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">28371 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">tc05_dashboardUrl</span>
+                <span class="method-start">51924 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc05_dashboardUrl status=SUCCESS method=DashboardTest.tc05_dashboardUrl()[pri:5, in...)</span>
+                <span class="method-start">52238 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc06_loginFormIsGone</span>
+                <span class="method-start">52238 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc06_loginFormIsGone status=SUCCESS method=DashboardTest.tc06_loginFormIsGone()[pri...)</span>
+                <span class="method-start">72531 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc07_userNameViaCss</span>
+                <span class="method-start">72533 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc07_userNameViaCss status=SUCCESS method=DashboardTest.tc07_userNameViaCss()[pri:7...)</span>
+                <span class="method-start">103311 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc08_userNameViaXPath</span>
+                <span class="method-start">103313 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc08_userNameViaXPath status=SUCCESS method=DashboardTest.tc08_userNameViaXPath()[p...)</span>
+                <span class="method-start">103436 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc09_userPhoneViaCss</span>
+                <span class="method-start">103437 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc09_userPhoneViaCss status=SUCCESS method=DashboardTest.tc09_userPhoneViaCss()[pri...)</span>
+                <span class="method-start">134261 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc10_userPhoneViaXPath</span>
+                <span class="method-start">134263 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc10_userPhoneViaXPath status=SUCCESS method=DashboardTest.tc10_userPhoneViaXPath()...)</span>
+                <span class="method-start">134418 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">tc11_fullProfileAssertion</span>
+                <span class="method-start">134419 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc11_fullProfileAssertion status=SUCCESS method=DashboardTest.tc11_fullProfileAsser...)</span>
+                <span class="method-start">195833 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">195834 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.go4whatsup.tests.TemplateTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">196120 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">initPages</span>
+                <span class="method-start">197759 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc01_createTemplateEndToEnd</span>
+                <span class="method-start">197760 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc01_createTemplateEndToEnd status=FAILURE method=TemplateTest.tc01_createTemplateE...)</span>
+                <span class="method-start">250017 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">initPages</span>
+                <span class="method-start">250119 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc02_createTemplateAndPollStatus</span>
+                <span class="method-start">250120 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc02_createTemplateAndPollStatus status=FAILURE method=TemplateTest.tc02_createTemp...)</span>
+                <span class="method-start">296149 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">initPages</span>
+                <span class="method-start">296242 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc03_directManageTemplateTestFlow</span>
+                <span class="method-start">296243 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureOnFailure([TestResult name=tc03_directManageTemplateTestFlow status=FAILURE method=TemplateTest.tc03_directMan...)</span>
+                <span class="method-start">330153 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">330241 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
